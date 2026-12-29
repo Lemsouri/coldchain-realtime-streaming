@@ -1,0 +1,17 @@
+# Spark / Streaming runtime
+checkpoints/
+metrics/
+*.jsonl
+*.parquet
+*.crc
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
