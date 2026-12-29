@@ -47,8 +47,8 @@ Pipeline de streaming temps réel conçu pour surveiller la chaîne du froid sur
 | `incidents_stability` (`40` incidents) | 40 | `identical_ids: true` | `ok: true` |
 
 ## 5. Rapports & Livrables
-- [Dossier d'architecture](docs/architecture.md)
-- [Dashboard opérationnel (PDF)](docs/Dashboard%20Operationnel%20%E2%80%94%20Chaine%20du%20Froid.pdf)
-- [Benchmark Spark Structured Streaming (PDF)](docs/benchmark_chart.pdf)
-- [Dashboard interactif (HTML)](docs/dashboard.html)
+- [Dossier d'architecture](https://github.com/Lemsouri/coldchain-realtime-streaming/blob/main/docs/architecture.md)
+- [Dashboard opérationnel (PDF)](https://github.com/Lemsouri/coldchain-realtime-streaming/blob/main/docs/Dashboard%20Operationnel%20%E2%80%94%20Chaine%20du%20Froid.pdf)
+- [Benchmark Spark Structured Streaming (PDF)](https://github.com/Lemsouri/coldchain-realtime-streaming/blob/main/docs/benchmark_chart.pdf)
+- [Dashboard interactif (HTML)](https://github.com/Lemsouri/coldchain-realtime-streaming/blob/main/docs/dashboard.html)
 - Les volumes Kafka, `checkpoints/`, `output/` et fichiers volumineux sont exclus via `.gitignore`.
